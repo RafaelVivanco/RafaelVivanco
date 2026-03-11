@@ -24,13 +24,11 @@ I’m passionate about building clean, functional web and mobile applications. I
       </ul>
     </td>
     <td width="60%" valign="top" align="right">
-  
-  ![](https://github-readme-stats.vercel.app/api?username=RafaelVivanco&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-
+  <br><br>
+  <!-- ![](https://github-readme-stats.vercel.app/api?username=RafaelVivanco&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/> -->
+      
   ![](https://nirzak-streak-stats.vercel.app/?user=RafaelVivanco&theme=dark&hide_border=false)<br/>
-
-  ![](https://github-readme-stats.vercel.app/api/top-langs/?username=RafaelVivanco&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-    </td>
+  <!-- ![](https://github-readme-stats.vercel.app/api/top-langs/?username=RafaelVivanco&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)-->
   </tr>
 </table>
 
