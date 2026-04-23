@@ -5,31 +5,22 @@
 I’m passionate about building clean, functional web and mobile applications. I love transforming ideas into real products with thoughtful design, scalable architecture and well-structured code. I care about performance, clarity, and delivering experiences that feel smooth and reliable.
 
 ## 🛠 Skills & 📊 Stats
-<table border="0">
-  <tr>
-    <td width="40%" valign="top">
-      <ul>
-        <li><b>Agile Frameworks</b> <i>(Scrum)</i></li>
-        <br>
-        <li><b>Containerization</b> <i>(Docker)</i></li>
-        <br>
-        <li><b> IDEs</b></b></b> <i>(Visual Studio Code & Jetbrains Ecosystem)</i>
-        <br>
-        <br>
-        <li><b>Software Architecture</b> <i>(Clean Architecture & Domain Driven Design)</i> </li>
-        <br>
-        <li><b>Testing</b> <i>(Swagger & Postman)</i></li>
-        <br>
-        <li><b>Other Tools</b> <i>(Figma & Jira & Trello)</i></li>
-      </ul>
-    </td>
-    <td width="60%" valign="top" align="right">
-  <br><br>
-  <!-- ![](https://github-readme-stats.vercel.app/api?username=RafaelVivanco&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/> -->
-      
-  ![](https://nirzak-streak-stats.vercel.app/?user=RafaelVivanco&theme=dark&hide_border=false)<br/>
+<ul>
+  <li><b>Agile Frameworks</b> <i>(Scrum)</i></li>
+    <br>
+  <li><b>Containerization</b> <i>(Docker)</i></li>
+    <br>
+  <li><b> IDEs</b></b></b> <i>(Visual Studio Code & Jetbrains Ecosystem)</i>
+    <br>
+  <li><b>Software Architecture</b> <i>(Clean Architecture & Domain Driven Design)</i> </li>
+    <br>
+  <li><b>Testing</b> <i>(Swagger & Postman)</i></li>
+    <br>
+  <li><b>Other Tools</b> <i>(Figma & Jira & Trello)</i></li>
+</ul>
+  <!-- ![](https://github-readme-stats.vercel.app/api?username=RafaelVivanco&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/> -->     
+  <!-- ![](https://nirzak-streak-stats.vercel.app/?user=RafaelVivanco&theme=dark&hide_border=false)<br/> -->
   <!-- ![](https://github-readme-stats.vercel.app/api/top-langs/?username=RafaelVivanco&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)-->
-  </tr>
 </table>
 
 ## 💻 Tech Stack
